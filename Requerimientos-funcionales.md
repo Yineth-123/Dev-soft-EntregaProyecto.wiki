@@ -1,6 +1,9 @@
 # Requerimientos funcionales
 [INDICE](https://github.com/Yineth-123/Dev-soft-EntregaProyecto/wiki/Entrega-proyecto-%E2%80%90-1)
 
+Los requerimientos funcionales describen las capacidades y servicios específicos que el sistema debe ofrecer a los usuarios o al negocio.
+Definen qué debe hacer el sistema, de manera clara, verificable y orientada a resultados, garantizando que cada funcionalidad contribuya al cumplimiento de los objetivos del proyecto.
+Estos requerimientos reflejan las acciones principales del usuario, como el registro, la gestión de datos, la generación de reportes y la interacción general con el sistema.
 
 <!--StartFragment--><html><head></head><body>
 ID | Requerimiento Funcional | Descripción
