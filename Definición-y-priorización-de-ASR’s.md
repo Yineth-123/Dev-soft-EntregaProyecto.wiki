@@ -15,6 +15,9 @@ Disponibilidad | El sistema debe estar disponible el 99% del tiempo en jornada l
 
 </body></html><!--EndFragment-->
 
+
+# ARBOL DE PRIORIZACIÓN
+
                         Calidad del Sistema
                         /           \
                 Seguridad           Rendimiento
