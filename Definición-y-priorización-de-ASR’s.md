@@ -14,3 +14,12 @@ Mantenibilidad | La estructura modular debe permitir la evolución del sistema s
 Disponibilidad | El sistema debe estar disponible el 99% del tiempo en jornada laboral. | Media
 
 </body></html><!--EndFragment-->
+
+                        Calidad del Sistema
+                        /           \
+                Seguridad           Rendimiento
+               /        \                 \
+     Autenticación     Trazabilidad     Escalabilidad
+                               \
+                            Mantenibilidad
+
