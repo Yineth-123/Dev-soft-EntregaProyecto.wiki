@@ -1,8 +1,7 @@
 # Requerimientos funcionales
 [INDICE](https://github.com/Yineth-123/Dev-soft-EntregaProyecto/wiki/Indice)
 
-<html>
-<body>
+
 <!--StartFragment--><html><head></head><body>
 ID | Requerimiento Funcional | Descripción
 -- | -- | --
@@ -18,6 +17,5 @@ RF09 | Visualizar historial de clientes | El sistema debe mostrar el historial d
 RF10 | Exportar datos | El sistema debe permitir exportar reportes en formato CSV o PDF.
 
 </body></html><!--EndFragment-->
-</body>
-</html>
+
 
