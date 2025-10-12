@@ -1,6 +1,9 @@
 # Requerimientos no funcionales
 [INDICE](https://github.com/Yineth-123/Dev-soft-EntregaProyecto/wiki/Entrega-proyecto-%E2%80%90-1)
 
+Los requerimientos no funcionales establecen las condiciones de calidad, rendimiento, seguridad y mantenibilidad que el sistema debe cumplir para garantizar un funcionamiento eficiente y confiable.
+A diferencia de los funcionales, no describen lo que el sistema hace, sino cómo debe hacerlo, definiendo características como la usabilidad, la disponibilidad, la trazabilidad y el tiempo de respuesta.
+Estos aspectos aseguran que el sistema sea seguro, estable, escalable y fácil de mantener, alineado con las restricciones tecnológicas y de negocio del proyecto.
 
 <!--StartFragment--><html><head></head><body>
 ID | Requerimiento No Funcional | Tipo | Descripción
