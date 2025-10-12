@@ -1,0 +1,1 @@
+# Definición y priorización de ASR’s (Architecturally Significant Requirements)
