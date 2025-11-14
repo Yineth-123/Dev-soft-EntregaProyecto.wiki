@@ -1,8 +1,8 @@
 # Indice
-[Vista de contexto](url)
-[Vista funcional](url)
-[Vista de información](url)
-[Vista de despliegue](url)
+* [Vista de contexto](url)
+* [Vista funcional](url)
+* [Vista de información](url)
+* [Vista de despliegue](url)
 
 
 
