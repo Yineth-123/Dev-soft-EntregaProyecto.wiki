@@ -68,14 +68,18 @@ PRODUCTO 1 → N VENTA_ITEM
 
 
 
-erDiagram
+
+# Modelo ER
 
 
   CLIENTE {
-    int id PK
-    string nombre
-    string email
-    string telefono
+    id PK int
+
+    nombre string
+
+    email string
+
+    telefono string
   }
 
   PRODUCTO {
