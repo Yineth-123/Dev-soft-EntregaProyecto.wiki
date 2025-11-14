@@ -3,14 +3,14 @@
 
 graph TD
 
- %% --- USUARIOS ---
+  %% --- USUARIOS ---
   subgraph USUARIOS["Dispositivos de Usuario"]
     U1[Navegador Web<br>Administrador]
     U2[Navegador Web<br>Vendedor]
     U3[Postman / Insomnia]
   end
 
- %% --- SERVIDOR BACKEND ---
+  %% --- SERVIDOR BACKEND ---
   subgraph BACKEND["Servidor Backend - Node.js + Express"]
     C1[Controladores<br>(Controllers)]
     C2[Servicios<br>(Business Logic)]
