@@ -74,7 +74,7 @@ PRODUCTO 1 → N VENTA_ITEM
 
   CLIENTE {
     
-   id PK int
+    id PK int
 
     nombre string
 
@@ -121,6 +121,8 @@ PRODUCTO 1 → N VENTA_ITEM
   }
 
   CLIENTE ||--o{ VENTA : "realiza"
+
   VENTA ||--o{ VENTA_ITEM : "contiene"
+
   PRODUCTO ||--o{ VENTA_ITEM : "es parte de"
 
