@@ -2,14 +2,14 @@
 [text](url)
 [text](url)
 
-## Vista de Contexto  
-```mermaid
+## Vista de contexto
 graph LR
   Cliente[Cliente] -->|Usa UI/API| Sistema[CRM-Ventas/Inventario]
   Vendedor[Vendedor] -->|Usa UI/API| Sistema
   Administrador[Administrador] -->|Usa UI/API| Sistema
-  SistemaFacturacion[Sistema Facturación Externo] -->|Consume API| Sistema
+  SistemaFacturacion[Sistema de Facturación Externo] -->|API| Sistema
   Sistema -->|Accede| BaseDatos[(Base de Datos)]
+
 
 
 ### 1.2 Vista Funcional  
