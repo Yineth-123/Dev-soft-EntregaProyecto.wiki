@@ -85,39 +85,39 @@ PRODUCTO 1 → N VENTA_ITEM
 
   PRODUCTO {
 
-   id int PK
+     id int PK
 
-   nombre  string 
+     nombre  string 
 
-   categoria  string 
+     categoria  string 
 
-   precio  float 
+     precio  float 
 
-   stock int
+     stock int
   }
 
   VENTA {
 
-   id int PK
+     id int PK
 
-   clienteId int FK
+     clienteId int FK
+ 
+     fecha  string 
 
-   fecha  string 
-
-   total  float 
+     total  float 
   }
 
   VENTA_ITEM {
 
-    id int PK 
+      id int PK 
 
-    ventaId int FK
+      ventaId int FK
 
-    productoId int FK
+      productoId int FK
 
-    cantidad int 
+      cantidad int 
 
-    precioUnitario float 
+      precioUnitario float 
   }
 
   CLIENTE ||--o{ VENTA : "realiza"
