@@ -1,15 +1,5 @@
 [Indice](https://github.com/Yineth-123/Dev-soft-EntregaProyecto/wiki/Entrega-proyecto-%E2%80%90-2)
 
-### 1.4 Vista de Despliegue  
-```markdown
-## Vista de Despliegue  
-```mermaid
-graph LR
-  User[Cliente/Vendedor/Administrador] -->|HTTP| AppServer[Servidor Node.js (API)]
-  AppServer -->|SQLite| DB[(Base de Datos SQLite)]
-  AppServer -->|HTTP| Facturacion[API Externa Facturación]
-  AppServer -->|SMTP| Email[Servidor SMTP Opcional]
-
 
 graph TD
 
