@@ -2,8 +2,8 @@
 [text](url)
 [text](url)
 
-## Vista de contexto
-graph LR
+# Vista de contexto
+
   Cliente[Cliente] -->|Usa UI/API| Sistema[CRM-Ventas/Inventario]
   Vendedor[Vendedor] -->|Usa UI/API| Sistema
   Administrador[Administrador] -->|Usa UI/API| Sistema
@@ -12,12 +12,10 @@ graph LR
 
 
 
-### 1.2 Vista Funcional  
-```markdown
-## Vista Funcional (Casos de Uso)  
-```mermaid
-graph TB
-  subgraph Actor
+# 1.2 Vista Funcional (Casos de Uso)  
+
+
+ Actor
     A1[Cliente]
     A2[Vendedor]
     A3[Administrador]
