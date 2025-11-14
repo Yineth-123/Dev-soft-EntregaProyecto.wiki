@@ -3,6 +3,7 @@
 
 graph TD
 
+
   %% --- USUARIOS ---
   subgraph USUARIOS["Dispositivos de Usuario"]
     U1[Navegador Web<br>Administrador]
