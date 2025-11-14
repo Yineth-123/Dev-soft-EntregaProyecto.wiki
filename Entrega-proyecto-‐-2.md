@@ -1,5 +1,5 @@
 # Indice
-* [Vista de contexto](url)
+* [Vista de contexto](https://github.com/Yineth-123/Dev-soft-EntregaProyecto/wiki/Vista-de-contexto)
 * [Vista funcional](url)
 * [Vista de información](url)
 * [Vista de despliegue](url)
