@@ -2,6 +2,8 @@
 
 
 erDiagram
+
+
   CLIENTE {
     int id PK
     string nombre
