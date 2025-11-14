@@ -1,6 +1,6 @@
 [Indice](https://github.com/Yineth-123/Dev-soft-EntregaProyecto/wiki/Entrega-proyecto-%E2%80%90-2)
 
-Vista Funcional – Sistema de Gestión de Ventas
+Vista de información – Sistema de Gestión de Ventas
 
 El sistema permite registrar clientes, productos y ventas, junto con los ítems asociados a cada venta.
 Soporta operaciones CRUD para cada entidad y asegura la relación entre los datos según el modelo presentado.
