@@ -73,7 +73,8 @@ PRODUCTO 1 → N VENTA_ITEM
 
 
   CLIENTE {
-    id PK int
+    
+   id PK int
 
     nombre string
 
@@ -83,6 +84,7 @@ PRODUCTO 1 → N VENTA_ITEM
   }
 
   PRODUCTO {
+
    id int PK
 
    nombre  string 
@@ -95,6 +97,7 @@ PRODUCTO 1 → N VENTA_ITEM
   }
 
   VENTA {
+
    id int PK
 
    clienteId int FK
@@ -105,6 +108,7 @@ PRODUCTO 1 → N VENTA_ITEM
   }
 
   VENTA_ITEM {
+
     id int PK 
 
     ventaId int FK
