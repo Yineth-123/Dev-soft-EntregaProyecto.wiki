@@ -12,13 +12,10 @@ Datos de los clientes registrados en el sistema.
 
 Campos:
 
-id (PK)
-
-nombre
-
-email
-
-telefono
+* id (PK)
+* nombre
+* email
+* telefono
 
 📦 PRODUCTO
 
@@ -26,15 +23,11 @@ Productos disponibles para la venta.
 
 Campos:
 
-id (PK)
-
-nombre
-
-categoria
-
-precio
-
-stock
+* id (PK)
+* nombre
+* categoria
+* precio
+* stock
 
 🧾 VENTA
 
@@ -42,13 +35,10 @@ Información general de cada compra realizada por un cliente.
 
 Campos:
 
-id (PK)
-
-clienteId (FK → CLIENTE)
-
-fecha
-
-total
+* id (PK)
+* clienteId (FK → CLIENTE)
+* fecha
+* total
 
 🛒 VENTA_ITEM
 
@@ -56,15 +46,11 @@ Detalle de los productos incluidos en cada venta.
 
 Campos:
 
-id (PK)
-
-ventaId (FK → VENTA)
-
-productoId (FK → PRODUCTO)
-
-cantidad
-
-precioUnitario
+* id (PK)
+* ventaId (FK → VENTA)
+* productoId (FK → PRODUCTO)
+* cantidad
+* precioUnitario
 
 🟦 2. Relaciones del Sistema
 
