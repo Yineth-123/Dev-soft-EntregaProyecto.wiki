@@ -1,15 +1,9 @@
 # Indice
-[text](url)
-[text](url)
+[Vista de contexto](url)
+[Vista funcional](url)
+[Vista de información](url)
+[Vista de despliegue](url)
 
-# Vista de contexto
-<img width="820" height="382" alt="image" src="https://github.com/user-attachments/assets/78dd33b3-5e98-4b9c-bce6-c16ae6311ef9" />
-
-  Cliente[Cliente] -->|Usa UI/API| Sistema[CRM-Ventas/Inventario]
-  Vendedor[Vendedor] -->|Usa UI/API| Sistema
-  Administrador[Administrador] -->|Usa UI/API| Sistema
-  SistemaFacturacion[Sistema de Facturación Externo] -->|API| Sistema
-  Sistema -->|Accede| BaseDatos[(Base de Datos)]
 
 
 
